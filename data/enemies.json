@@ -1,0 +1,7 @@
+{
+  "militia": { "name": "黄巾步卒", "hp": 64, "speed": 30, "reward": 9, "damage": 1, "radius": 8, "color": "#b85c38" },
+  "runner": { "name": "轻骑斥候", "hp": 48, "speed": 48, "reward": 10, "damage": 1, "radius": 7, "color": "#d68c45" },
+  "armor": { "name": "重甲刀兵", "hp": 190, "speed": 19, "reward": 18, "damage": 2, "radius": 10, "armor": 0.22, "color": "#596b78" },
+  "swarm": { "name": "流寇", "hp": 32, "speed": 36, "reward": 6, "damage": 1, "radius": 6, "color": "#8d6a3f" },
+  "boss": { "name": "黄巾渠帅", "hp": 780, "speed": 15, "reward": 100, "damage": 6, "radius": 15, "armor": 0.12, "color": "#7b2635" }
+}

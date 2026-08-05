@@ -1,0 +1,32 @@
+{
+  "arrow": {
+    "name": "神臂弓塔",
+    "description": "射程远，优先攻击最接近阿斗的敌人。",
+    "color": "#385f71",
+    "levels": [
+      { "cost": 45, "damage": 17, "range": 78, "cooldown": 0.62 },
+      { "cost": 62, "damage": 29, "range": 84, "cooldown": 0.56 },
+      { "cost": 92, "damage": 46, "range": 90, "cooldown": 0.5 }
+    ]
+  },
+  "spear": {
+    "name": "龙枪营",
+    "description": "近距离横扫，对目标周围造成范围伤害。",
+    "color": "#8f3d2f",
+    "levels": [
+      { "cost": 58, "damage": 13, "range": 57, "cooldown": 0.92, "splash": 25 },
+      { "cost": 72, "damage": 22, "range": 61, "cooldown": 0.82, "splash": 28 },
+      { "cost": 105, "damage": 35, "range": 66, "cooldown": 0.72, "splash": 32 }
+    ]
+  },
+  "drum": {
+    "name": "定军鼓",
+    "description": "周期震鼓，降低范围内敌人的移动速度。",
+    "color": "#a47b32",
+    "levels": [
+      { "cost": 52, "damage": 0, "range": 69, "cooldown": 1.25, "slow": 0.28, "slowDuration": 0.8 },
+      { "cost": 66, "damage": 0, "range": 75, "cooldown": 1.08, "slow": 0.38, "slowDuration": 0.95 },
+      { "cost": 96, "damage": 0, "range": 82, "cooldown": 0.92, "slow": 0.48, "slowDuration": 1.1 }
+    ]
+  }
+}

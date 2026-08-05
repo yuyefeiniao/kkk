@@ -1,0 +1,11 @@
+{
+  "name": "longdan-huzhu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:config": "node scripts/build-config.js",
+    "serve": "node scripts/serve.js",
+    "test": "node --test"
+  }
+}
